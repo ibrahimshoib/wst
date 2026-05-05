@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>How Does Allah Think of Us — Shaykh Arsalan</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Reem+Kufi:wght@400;500;600&family=Scheherazade+New:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg-primary: #f4ead5;
+    --bg-deep: #ebe0c4;
+    --ink: #2c1810;
+    --ink-soft: #4a3526;
+    --ink-faded: #6b5340;
+    --gold: #b8860b;
+    --gold-light: #d4a93b;
+    --gold-deep: #8b6508;
+    --teal: #1e5f5b;
+    --teal-deep: #0f3d3a;
+    --crimson: #8b2635;
+    --rule: #c9b88a;
+    --paper: #faf3e0;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg-primary);
+    background-image:
+      radial-gradient(ellipse at top left, rgba(184, 134, 11, 0.08), transparent 50%),
+      radial-gradient(ellipse at bottom right, rgba(30, 95, 91, 0.06), transparent 50%),
+      url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='4' height='4'><circle cx='1' cy='1' r='0.4' fill='%23b8860b' opacity='0.06'/></svg>");
+    color: var(--ink);
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 19px;
+    line-height: 1.75;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  /* Decorative geometric border pattern */
+  .pattern-border {
+    height: 28px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 28'><g fill='none' stroke='%23b8860b' stroke-width='0.8'><path d='M0 14 L10 4 L20 14 L30 4 L40 14 L50 4 L60 14 L50 24 L40 14 L30 24 L20 14 L10 24 Z'/><circle cx='10' cy='14' r='1.5' fill='%23b8860b'/><circle cx='30' cy='14' r='1.5' fill='%23b8860b'/><circle cx='50' cy='14' r='1.5' fill='%23b8860b'/></g></svg>");
+    background-repeat: repeat-x;
+    background-size: 60px 28px;
+    opacity: 0.7;
+  }
+
+  /* Hero */
+  .hero {
+    position: relative;
+    padding: 80px 24px 60px;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 700px;
+    height: 700px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'><g fill='none' stroke='%23b8860b' stroke-width='0.4' opacity='0.5'><circle cx='100' cy='100' r='90'/><circle cx='100' cy='100' r='70'/><circle cx='100' cy='100' r='50'/><circle cx='100' cy='100' r='30'/><g><path d='M100 10 L130 70 L195 75 L145 115 L160 180 L100 145 L40 180 L55 115 L5 75 L70 70 Z'/></g><g transform='rotate(36 100 100)'><path d='M100 10 L130 70 L195 75 L145 115 L160 180 L100 145 L40 180 L55 115 L5 75 L70 70 Z'/></g></g></svg>");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+    opacity: 0.35;
+    pointer-events: none;
+    animation: slowSpin 120s linear infinite;
+  }
+
+  @keyframes slowSpin {
+    from { transform: translate(-50%, -50%) rotate(0deg); }
+    to { transform: translate(-50%, -50%) rotate(360deg); }
+  }
+
+  .bismillah {
+    font-family: 'Amiri', serif;
+    font-size: 2rem;
+    color: var(--gold-deep);
+    margin-bottom: 32px;
+    direction: rtl;
+    position: relative;
+    z-index: 2;
+    letter-spacing: 0.02em;
+  }
+
+  .ornament {
+    display: inline-block;
+    font-size: 1.6rem;
+    color: var(--gold);
+    margin: 16px 0;
+    position: relative;
+    z-index: 2;
+  }
+
+  .hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 400;
+    font-style: italic;
+    font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+    line-height: 1.1;
+    color: var(--ink);
+    margin: 12px auto 18px;
+    max-width: 800px;
+    position: relative;
+    z-index: 2;
+    letter-spacing: -0.01em;
+  }
+
+  .hero h1 em {
+    color: var(--teal-deep);
+    font-style: italic;
+  }
+
+  .attribution {
+    font-family: 'Reem Kufi', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ink-faded);
+    margin-top: 24px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .attribution::before,
+  .attribution::after {
+    content: '';
+    display: inline-block;
+    width: 40px;
+    height: 1px;
+    background: var(--gold);
+    vertical-align: middle;
+    margin: 0 16px;
+  }
+
+  /* Container */
+  .container {
+    max-width: 780px;
+    margin: 0 auto;
+    padding: 60px 28px;
+    position: relative;
+  }
+
+  /* Section headings */
+  h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-weight: 500;
+    font-style: italic;
+    font-size: 2rem;
+    color: var(--teal-deep);
+    margin: 56px 0 24px;
+    text-align: center;
+    position: relative;
+    padding-bottom: 18px;
+  }
+
+  h2::after {
+    content: '✦';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: var(--gold);
+    font-size: 1rem;
+    background: var(--bg-primary);
+    padding: 0 12px;
+  }
+
+  h2::before {
+    content: '';
+    position: absolute;
+    bottom: 8px;
+    left: 20%;
+    right: 20%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--rule), transparent);
+  }
+
+  h3 {
+    font-family: 'Reem Kufi', sans-serif;
+    font-weight: 500;
+    font-size: 1.05rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+    margin: 36px 0 16px;
+  }
+
+  p {
+    margin-bottom: 18px;
+    color: var(--ink-soft);
+  }
+
+  /* Drop cap on opening paragraph */
+  .opening::first-letter {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4.5rem;
+    float: left;
+    line-height: 0.9;
+    padding: 8px 12px 0 0;
+    color: var(--gold-deep);
+    font-weight: 500;
+    font-style: italic;
+  }
+
+  /* Quranic ayah block */
+  .ayah {
+    margin: 40px -20px;
+    padding: 36px 32px;
+    background: var(--paper);
+    border-radius: 4px;
+    position: relative;
+    box-shadow:
+      0 0 0 1px var(--rule),
+      0 0 0 4px var(--paper),
+      0 0 0 5px var(--gold),
+      0 8px 24px rgba(44, 24, 16, 0.08);
+  }
+
+  .ayah::before,
+  .ayah::after {
+    content: '';
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    border: 1.5px solid var(--gold);
+  }
+
+  .ayah::before {
+    top: -2px;
+    left: -2px;
+    border-right: none;
+    border-bottom: none;
+  }
+
+  .ayah::after {
+    bottom: -2px;
+    right: -2px;
+    border-left: none;
+    border-top: none;
+  }
+
+  .ayah .arabic {
+    font-family: 'Scheherazade New', 'Amiri', serif;
+    font-size: 2rem;
+    line-height: 2.2;
+    color: var(--ink);
+    text-align: center;
+    direction: rtl;
+    margin-bottom: 24px;
+    font-weight: 400;
+  }
+
+  .ayah .translation {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    text-align: center;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  .ayah .reference {
+    display: block;
+    text-align: center;
+    margin-top: 16px;
+    font-family: 'Reem Kufi', sans-serif;
+    font-size: 0.78rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--gold-deep);
+  }
+
+  /* Hadith block — different styling */
+  .hadith {
+    margin: 36px 0;
+    padding: 28px 32px 28px 28px;
+    background: linear-gradient(to right, rgba(30, 95, 91, 0.06), transparent);
+    border-left: 3px solid var(--teal);
+    position: relative;
+  }
+
+  .hadith::before {
+    content: '❝';
+    position: absolute;
+    top: -8px;
+    left: 16px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 3rem;
+    color: var(--teal);
+    line-height: 1;
+    background: var(--bg-primary);
+    padding: 0 8px;
+  }
+
+  .hadith .label {
+    font-family: 'Reem Kufi', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--teal-deep);
+    margin-bottom: 12px;
+    margin-top: 8px;
+  }
+
+  .hadith .text {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.15rem;
+    color: var(--ink);
+    line-height: 1.7;
+  }
+
+  /* Pull quote */
+  .pull-quote {
+    margin: 48px -16px;
+    padding: 40px 32px;
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    color: var(--crimson);
+    position: relative;
+  }
+
+  .pull-quote::before,
+  .pull-quote::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 20px auto;
+  }
+
+  /* Arabic dua inline */
+  .dua-inline {
+    display: block;
+    text-align: center;
+    font-family: 'Scheherazade New', serif;
+    font-size: 1.5rem;
+    color: var(--gold-deep);
+    margin: 20px 0;
+    direction: rtl;
+  }
+
+  /* Numbered list — for the two paths */
+  .pathways {
+    counter-reset: path;
+    margin: 32px 0;
+  }
+
+  .pathway {
+    position: relative;
+    padding: 20px 24px 20px 70px;
+    margin-bottom: 16px;
+    background: rgba(184, 134, 11, 0.05);
+    border-radius: 4px;
+    counter-increment: path;
+  }
+
+  .pathway::before {
+    content: counter(path, decimal);
+    position: absolute;
+    left: 20px;
+    top: 22px;
+    width: 36px;
+    height: 36px;
+    border: 1.5px solid var(--gold);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Reem Kufi', sans-serif;
+    color: var(--gold-deep);
+    font-weight: 500;
+  }
+
+  /* Highlight callout */
+  .callout {
+    margin: 32px 0;
+    padding: 20px 24px;
+    border-top: 1px solid var(--gold);
+    border-bottom: 1px solid var(--gold);
+    text-align: center;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: var(--ink);
+  }
+
+  /* Closing */
+  .closing {
+    text-align: center;
+    margin-top: 80px;
+    padding: 48px 24px;
+  }
+
+  .closing .arabic-final {
+    font-family: 'Amiri', serif;
+    font-size: 1.4rem;
+    color: var(--teal-deep);
+    margin: 24px 0;
+    direction: rtl;
+  }
+
+  .closing .signoff {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    color: var(--gold-deep);
+    margin-top: 20px;
+  }
+
+  /* Highlight emphasis */
+  em.highlight {
+    color: var(--crimson);
+    font-style: italic;
+    font-weight: 500;
+  }
+
+  strong {
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  /* Section star divider */
+  .star-divider {
+    text-align: center;
+    margin: 48px 0;
+    color: var(--gold);
+    letter-spacing: 1.5em;
+    font-size: 0.9rem;
+  }
+
+  /* Animation on load */
+  .fade-in {
+    opacity: 0;
+    animation: fadeUp 1.2s ease forwards;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .delay-1 { animation-delay: 0.2s; }
+  .delay-2 { animation-delay: 0.5s; }
+  .delay-3 { animation-delay: 0.8s; }
+
+  /* Responsive */
+  @media (max-width: 640px) {
+    body { font-size: 17px; }
+    .hero { padding: 50px 20px 40px; }
+    .container { padding: 40px 20px; }
+    .ayah { margin: 32px -8px; padding: 28px 20px; }
+    .ayah .arabic { font-size: 1.5rem; line-height: 2; }
+    .pull-quote { font-size: 1.2rem; margin: 36px -8px; padding: 28px 16px; }
+    .hero::before { width: 400px; height: 400px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="pattern-border"></div>
+
+<header class="hero">
+  <div class="bismillah fade-in">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</div>
+  <div class="ornament fade-in delay-1">❋</div>
+  <h1 class="fade-in delay-1">How Does <em>Allah</em><br>Think of Us?</h1>
+  <p class="attribution fade-in delay-2">Shaykh Arsalan</p>
+</header>
+
+<div class="pattern-border"></div>
+
+<main class="container">
+
+  <p class="opening">Every single one of us understands that we believe in God — irrespective of what we know of Allah. Every one of us carries an image of God in our hearts. That image, an idea, a personalized understanding of Allah in our heads, often determines our standing with respect to religion.</p>
+
+  <p>So we must ask ourselves: <em class="highlight">How do I think of Allah ﷻ? And how does Allah think of us?</em></p>
+
+  <p>Research in psychology by John Bowlby points to a fundamental human need — the need to be attached, and to be known. Yet too often, we have been convinced that Allah is upset with us, distant from us, ready to turn away.</p>
+
+  <div class="star-divider">✦ ✦ ✦</div>
+
+  <h2>The Gumaan We Hold</h2>
+
+  <div class="ayah">
+    <div class="arabic">وَطَآئِفَةٌۭ قَدْ أَهَمَّتْهُمْ أَنفُسُهُمْ يَظُنُّونَ بِٱللَّهِ غَيْرَ ٱلْحَقِّ ظَنَّ ٱلْجَـٰهِلِيَّةِ</div>
+    <div class="translation">"Another group was worrying about their own selves, harbouring thoughts about Allah that were untrue — thoughts of ignorance."</div>
+    <span class="reference">Surah Āl-ʿImrān · 3 : 154</span>
+  </div>
+
+  <p>Your <em>gumaan</em> of Allah should never be negative — in any case. Know that Allah will never stoop down to human levels of revenge. <strong>Allah agar saza bhi dety hain to uske peechy behtari hoti hai.</strong> Halaat achay hon ya buray, Allah ke baray mai gumaan bura nahi hona chahiye.</p>
+
+  <p>The Prophet ﷺ taught us to seek refuge with this dua:</p>
+
+  <div class="dua-inline">أَعُوذُ بِاللَّهِ مِنَ الشَّكِّ وَالشِّرْكِ</div>
+
+  <div class="hadith">
+    <div class="label">Hadith Qudsi</div>
+    <p class="text">Allah the Almighty says: <em>"I am as My servant thinks I am. I am with him when he makes mention of Me."</em></p>
+  </div>
+
+  <p>It is as though Allah is saying: <em class="highlight">the ball is in your court. Tum jesa socho ge wesa mamla hoga.</em></p>
+
+  <p>There is a love and trust we always feel when we meet someone who has good gumaan of us. In the same way, Allah ﷻ is razi of a person who thinks well of Him and loves Him — and Allah does not like the one who doubts His qadr and His abilities. <strong>Imaan hai hi ye ke Allah ke baray mai acha socha jaye.</strong></p>
+
+  <p>Three days before leaving this world, the Prophet ﷺ said: <em>None of you should die except while having the most positive, most zabardast gumaan of Allah ﷻ.</em></p>
+
+  <div class="pull-quote">
+    Tum chahay jitna door ho jaye —<br>
+    all it takes is a good thought of Allah ﷻ to return.
+  </div>
+
+  <h2>Allah Is Not an Inspector</h2>
+
+  <p>Allah is not an auditor, a thanedar, an inspector standing over us. He is not sitting and waiting for us to sin, so that He may punish us at once. We have internalized that we are not pious, and that Allah only listens to the duas of those who are pious.</p>
+
+  <p>The mayusi from our own sins leads us to believe that we are not worth the love of Allah ﷻ. Eighty percent of us have, at some point, tried to become naik. That attempt seemed to fail. We formed a negative perception of ourselves and lost all hope — continuing our lives in the void of ignorance once again.</p>
+
+  <p>We have also attached our relationship with Allah to <em>conditions</em>. But nafil, sadqah, and good actions are <strong>motivations</strong>, not conditions for earning the love of Allah.</p>
+
+  <div class="ayah">
+    <div class="arabic">وَإِذَا سَأَلَكَ عِبَادِى عَنِّى فَإِنِّى قَرِيبٌ ۖ أُجِيبُ دَعْوَةَ ٱلدَّاعِ إِذَا دَعَانِ</div>
+    <div class="translation">"When My servants ask you about Me, then (tell them that) I am near. I respond to the call of one when he prays to Me; so they should respond to Me, and have faith in Me, so that they may be on the right path."</div>
+    <span class="reference">Surah al-Baqarah · 2 : 186</span>
+  </div>
+
+  <p>We must either accept this as true, or deny it — but do so with unwavering conviction. Allah always answers our duas, and at the perfect timing.</p>
+
+  <div class="star-divider">✦ ✦ ✦</div>
+
+  <h2>The Comfort of Surah Duha</h2>
+
+  <p>Read Surah Duha once in namaz, and feel the love of your Lord through your soul:</p>
+
+  <div class="ayah">
+    <div class="translation">"Surely the Hereafter is much better for you than the present life."<br><br>"And of course, your Lord will give you so much that you will be pleased."<br><br>"Did He not find you unguided then guided you?"</div>
+    <span class="reference">Surah aḍ-Ḍuḥā</span>
+  </div>
+
+  <p>Imagine the mess you were in once, and how Allah gave you tranquility through His proximity. <em class="highlight">If Allah brought you close to Him before, why would He not do it again?</em> Allah does not change.</p>
+
+  <h2>The Living Miracle</h2>
+
+  <p>The Quran is a living miracle — not just because it does not change. The real miracle is that it timelessly conveys its message across thousands of years. Every time we fall, there is a Quranic ayah waiting to lift us back up.</p>
+
+  <div class="ayah">
+    <div class="arabic">فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ ٱلْعُسْرِ يُسْرًۭا</div>
+    <div class="translation">"So, undoubtedly, along with the hardship there is ease. Undoubtedly, along with the hardship there is ease."</div>
+    <span class="reference">Surah ash-Sharḥ · 94 : 5–6</span>
+  </div>
+
+  <div class="callout">
+    Whenever you are in difficulty, simply think of the ease that is with you —<br>and you will realize you have a hundred blessings alongside it.
+  </div>
+
+  <div class="ayah">
+    <div class="arabic">وَهُوَ مَعَكُمْ أَيْنَ مَا كُنتُمْ</div>
+    <div class="translation">"And He is with you wherever you are."</div>
+    <span class="reference">Surah al-Ḥadīd · 57 : 4</span>
+  </div>
+
+  <p>Whenever Allah ﷻ sends a difficulty, He sends ten more support pillars alongside it — but we do not see them, because of our wrong perspective.</p>
+
+  <h2>The Sinner Who Was Forgiven</h2>
+
+  <div class="hadith">
+    <div class="label">Hadith</div>
+    <p class="text">A sinner realized that he would face severe torment after death. He asked his family to burn him after he died and to scatter his ashes across the world — much the way we clear our browser history, hide in incognito, conceal ourselves behind closed doors. He thought he would escape that way. But Allah resurrected him and asked, <em>"Why did you do this?"</em> The man replied, <em>"O Allah — I feared You!"</em> And Allah said: <em>"I forgive you."</em></p>
+  </div>
+
+  <p>We are 1400 years away from the time of the Prophet ﷺ, in a fitnah-ridden age. Do we think Allah ﷻ will not take this into account, that He will not be lenient with us? He most certainly will be.</p>
+
+  <p>But there are two ways to walk with this hope:</p>
+
+  <div class="pathways">
+    <div class="pathway">
+      <strong>We build spiritual armour</strong> around ourselves — using the ayaat we know to stand back up after every fall. When everything else fails, our imaan and our zann of Allah remain our greatest assets.
+    </div>
+    <div class="pathway">
+      <strong>Or we create false assumptions</strong> to follow our desires, and quietly stop struggling for the love and proximity of Allah.
+    </div>
+  </div>
+
+  <div class="star-divider">✦ ✦ ✦</div>
+
+  <h2>The Legacy We Are Shaped For</h2>
+
+  <p>All of the Quran and hadith exists to build us into the legacy left for us by the Prophet ﷺ. Stop thinking of troubles as saza, as the end. Every single thing we face, every single thing we do, is a source of development — shaping us into the awliyah we are meant to become. The lives of the Sahaba epitomize this very journey.</p>
+
+  <p>And the most beautiful thing about you — about us — is that we are a beautiful jamaa'ah that comes together. How, despite our differences, we unite. In aitekaaf. On a trip. In remembrance.</p>
+
+  <div class="closing">
+    <div class="ornament">❋</div>
+    <p style="font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.35rem; color: var(--ink); line-height: 1.6;">May Allah grant us the ability for beautiful amal,<br>and ishq-e-haqeeqi — true, genuine love.</p>
+    <div class="arabic-final">آمين يا رب العالمين</div>
+    <p class="signoff">JazākAllāhu Khayran 🤍</p>
+  </div>
+
+</main>
+
+<div class="pattern-border"></div>
+
+</body>
+</html>
